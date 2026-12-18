@@ -3,7 +3,7 @@
 A lightweight userscript for **Outlook on the Web** (`outlook.live.com`, `outlook.office.com`, `outlook.office365.com`, `outlook.cloud.microsoft`, and `-sdf` variants) that removes ads, promotional banners, tips popups, and sidebar/header product placement.
 
 > **Using the New Outlook Windows desktop app (`olk.exe`)?**  
-> Check out the Windhawk mod: [`new-outlook-patcher`](https://github.com/ramensoftware/windhawk-mods/pull/8868).
+> Check out the Windhawk mod, merged into the official collection: [`new-outlook-patcher`](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/new-outlook-patcher.wh.cpp).
 
 ## Install
 
@@ -36,7 +36,7 @@ All 12 web rules are enabled by default and can be toggled individually from you
 适用于 **Outlook 网页版**（`outlook.live.com`、`outlook.office.com`、`outlook.office365.com`、`outlook.cloud.microsoft` 及 `-sdf` 域名）的轻量级油猴脚本，用于屏蔽邮件列表首条广告、OneDrive 横幅、广告面板、Tips 提示弹窗以及侧边栏/顶栏推广入口。
 
 > **如果你使用的是 Windows 新版 Outlook 桌面客户端（`olk.exe`）：**  
-> 请使用对应的 Windhawk 插件：[`new-outlook-patcher`](https://github.com/ramensoftware/windhawk-mods/pull/8868)。
+> 请使用对应的 Windhawk 插件（已合并进官方库）：[`new-outlook-patcher`](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/new-outlook-patcher.wh.cpp)。
 
 ## 安装方法
 
